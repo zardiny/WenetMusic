@@ -1,0 +1,16 @@
+<div class="login-form">
+<form action="#" method="POST" enctype="multipart/form-data">
+{% csrf_token %}
+<div class="form-group">
+  <label>Music Name</label>
+  <input type="text" class="form-control" name = "MusicName" id="MusicName" >
+<label>Proposed By</label>
+<input type="text" class="form-control" name = "ProposedBy" id="ProposedBy" >
+ <label>Description</label>
+<input type="text" class="form-control" name = "Description"  id="Description" >
+ <input type="file" class="btn oneMusic-btn mt-30" name="MusicFile">
+</div>
+
+<button type="submit" class="btn oneMusic-btn mt-30">Add</button>
+</form>
+</div>

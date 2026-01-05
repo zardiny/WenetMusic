@@ -1,0 +1,12 @@
+<div class="login-form">
+<form action="#" method="POST">
+{% csrf_token %}
+<div class="form-group">
+  <label>Music Name</label>
+<input type="text" class="form-control" name = "MusicName" id="MusicName" value="{{music.MusicName}}">
+<label>Proposed By</label>
+<input type="text" class="form-control" name = "ProposedBy" id="ProposedBy" value="{{music.ProposedBy}}">
+</div>
+<button type="submit" class="btn oneMusic-btn mt-30">Update</button>
+</form>
+</div>
